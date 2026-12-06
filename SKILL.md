@@ -1,6 +1,6 @@
 ---
 name: accessibility-blueprint
-description: Design, implement, audit, or verify accessibility as observable user interaction, not a color or linting checklist. Use for keyboard access, screen readers, semantics, focus, forms, dialogs, status messages, zoom/reflow, contrast, target size, reduced motion, captions, accessible authentication, WCAG conformance, or assistive-technology regressions across web and native interfaces.
+description: Design, implement, audit, or verify accessibility as observable user interaction. Use for keyboard access, screen readers, semantics, focus, forms, dialogs, status messages, zoom/reflow, contrast, target size, reduced motion, captions, accessible authentication, WCAG conformance, or assistive-technology regressions across web and native interfaces. General visual consistency alone is a separate concern; combine both when needed.
 license: MIT
 ---
 
